@@ -8,8 +8,6 @@ Diagramy wykonane w notacji [C4](https://c4model.com) w draw.io.
 | `c4-*.drawio.svg` | Pojedyncze diagramy: GitHub pokazuje je jako obraz, a draw.io otwiera je do edycji |
 | `c4-*.png` | Obrazy do wklejenia np. do Worda |
 
-**Edycja:** otwórz plik na <https://app.diagrams.net> (*File → Open from → Device* albo *GitHub*) lub w aplikacji draw.io Desktop. W VS Code działa rozszerzenie *Draw.io Integration*.
-
 ## Poziom 1. Diagram kontekstu
 
 Kto korzysta z systemu i z jakimi systemami zewnętrznymi on współpracuje.
