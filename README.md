@@ -14,7 +14,7 @@ Diagramy wykonane w notacji [C4](https://c4model.com) w draw.io.
 
 Kto korzysta z systemu i z jakimi systemami zewnętrznymi on współpracuje.
 
-![Diagram kontekstu](c4-1-kontekst.drawio.svg)
+![Diagram kontekstu](c4-1-kontekst.drawiosvg)
 
 ## Poziom 2. Diagram kontenerów
 
